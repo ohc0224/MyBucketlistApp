@@ -1,0 +1,65 @@
+[
+  {
+    "id": 1,
+    "name": "여행",
+    "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/category_travel.png",
+    "items": [
+      {
+        "id": 1,
+        "title": "기차 타고 즉흥여행 가기",
+        "tag": "당일치기 · 바다",
+        "description": "충동적으로 아무 계획 없이 아침 기차를 타고 아무 바다에 가서 바닷가를 걷고, 돌아오기 전에 마음에 드는 풍경을 한 장 남긴다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_train.png"
+      },
+      {
+        "id": 2,
+        "title": "별 보며 캠핑하기",
+        "tag": "1박 2일 · 캠핑",
+        "description": "해가 지기 전에 텐트를 치고, 밤에는 돗자리에 누워 직접 별자리를 찾아본다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_camping.png"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "취미",
+    "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/category_hobby.png",
+    "items": [
+      {
+        "id": 3,
+        "title": "골프 초보 탈출하기",
+        "tag": "운동 · 골프",
+        "description": "골린이를 탈출하고 필드에 나갈 실력까지 키운다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_golf.png"
+      },
+      {
+        "id": 4,
+        "title": "여행 일기 한 권 채우기",
+        "tag": "다이어리 · 기록",
+        "description": "여행에서 모은 티켓과 사진을 붙이고, 그날 가장 기억하고 싶은 순간을 한 문장씩 적는다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_diary.png"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "도전",
+    "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/category_challenge.png",
+    "items": [
+      {
+        "id": 5,
+        "title": "스위스에서 패러글라이딩 하기",
+        "tag": "여행 · 공포증 극복",
+        "description": "광활한 풍경 속에서 패러글라이딩 하며 웃는 얼굴로 사진을 한 장 찍는다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_paragliding.png"
+      },
+      {
+        "id": 6,
+        "title": "첫 5km 달리기",
+        "tag": "야외 · 달리기",
+        "description": "동네에서 좋아하는 길을 연결해 5km 코스를 만들고, 기록에 신경 쓰지 않고 내 속도로 완주한다.",
+        "img_src": "https://raw.githubusercontent.com/ohc0224/MyBucketlistApp/main/icon_running.png"
+      }
+    ]
+  }
+]
